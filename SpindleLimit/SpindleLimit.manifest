@@ -1,0 +1,14 @@
+{
+	"autodeskProduct": "Fusion",
+	"type": "addin",
+	"id": "7ca0bb0b-0fbc-48c4-86c4-db813f7a0974",
+	"author": "FaceMill",
+	"description": {
+		"": "Spindle Limit (Manufacture > Manage). Fits speeds and feeds to a machine's spindle, in the open CAM document or in selected tool libraries: caps the rpm and scales every feedrate by the same ratio, so chip load is unchanged. Optionally raises tools whose presets carry a full-speed tag. Reversible."
+	},
+	"version": "1.0.0",
+	"runOnStartup": true,
+	"supportedOS": "windows|mac",
+	"editEnabled": true,
+	"iconFilename": "resources/32x32.png"
+}
